@@ -70,6 +70,7 @@ Lecture notes, proof supplements, and problem banks for mathematics and statisti
 - [DeepNeuralNetworks_Ch12 ODEs, SDEs, Flow and Diffusion Models](<Mathematics/Deep-Neural-Networks/DeepNeuralNetworks_Ch12 ODEs, SDEs, Flow and Diffusion Models.pdf>)
 - [DeepNeuralNetworks_Ch13 The Fokker-Planck Equation and Reverse-Time SDEs](<Mathematics/Deep-Neural-Networks/DeepNeuralNetworks_Ch13 The Fokker-Planck Equation and Reverse-Time SDEs.pdf>)
 - [DeepNeuralNetworks_Ch14 Score-Based Generative Models and Score Matching](<Mathematics/Deep-Neural-Networks/DeepNeuralNetworks_Ch14 Score-Based Generative Models and Score Matching.pdf>)
+- [DeepNeuralNetworks_Ch15 Sliced Score Matching and ε-Parameterization](<Mathematics/Deep-Neural-Networks/DeepNeuralNetworks_Ch15 Sliced Score Matching and ε-Parameterization.pdf>)
 - [DeepNeuralNetworks_Ch8S Learning Error and Neural Network Approximation](<Mathematics/Deep-Neural-Networks/DeepNeuralNetworks_Ch8S Learning Error and Neural Network Approximation.pdf>)
 - [DeepNeuralNetworks_Combined](<Mathematics/Deep-Neural-Networks/DeepNeuralNetworks_Combined.pdf>)
 
