@@ -346,6 +346,7 @@ Lecture notes, proof supplements, and problem banks for mathematics and statisti
 - [Multivariate_Ch13 Regression with Measurement Error](<Statistics/Multivariate-Analysis/Multivariate_Ch13 Regression with Measurement Error.pdf>)
 - [Multivariate_Ch14 Probabilistic Graphical Models Directed and Undirected Models](<Statistics/Multivariate-Analysis/Multivariate_Ch14 Probabilistic Graphical Models Directed and Undirected Models.pdf>)
 - [Multivariate_Ch15 Markov Equivalence and Faithfulness](<Statistics/Multivariate-Analysis/Multivariate_Ch15 Markov Equivalence and Faithfulness.pdf>)
+- [Multivariate_Ch16 Learning Gaussian Graphs](<Statistics/Multivariate-Analysis/Multivariate_Ch16 Learning Gaussian Graphs.pdf>)
 - [Multivariate_Combined](<Statistics/Multivariate-Analysis/Multivariate_Combined.pdf>)
 - [Multivariate_Problems](<Statistics/Multivariate-Analysis/Multivariate_Problems.pdf>)
 - [Multivariate_Solutions](<Statistics/Multivariate-Analysis/Multivariate_Solutions.pdf>)
