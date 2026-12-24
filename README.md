@@ -464,6 +464,9 @@ Lecture notes, proof supplements, and problem banks for mathematics and statisti
 - [SurvivalAnalysis_L11 Cox Proportional Hazards Regression (Part 1)](<Statistics/Survival-Analysis/SurvivalAnalysis_L11 Cox Proportional Hazards Regression (Part 1).pdf>)
 - [SurvivalAnalysis_L12 Cox Proportional Hazards Regression (Part 2)](<Statistics/Survival-Analysis/SurvivalAnalysis_L12 Cox Proportional Hazards Regression (Part 2).pdf>)
 - [SurvivalAnalysis_L13 Refinements of the Proportional Hazards Model](<Statistics/Survival-Analysis/SurvivalAnalysis_L13 Refinements of the Proportional Hazards Model.pdf>)
+- [SurvivalAnalysis_L14 Parametric Regression](<Statistics/Survival-Analysis/SurvivalAnalysis_L14 Parametric Regression.pdf>)
+- [SurvivalAnalysis_L15 Regression Diagnostics](<Statistics/Survival-Analysis/SurvivalAnalysis_L15 Regression Diagnostics.pdf>)
+- [SurvivalAnalysis_L16 Competing Risks and Modern Methods](<Statistics/Survival-Analysis/SurvivalAnalysis_L16 Competing Risks and Modern Methods.pdf>)
 
 ### Time Series Analysis
 
