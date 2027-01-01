@@ -1,6 +1,6 @@
 # Lecture Notes
 
-Lecture notes, proof supplements, and problem banks for mathematics and statistics courses (PDF).
+Lecture notes, proof supplements, and problem banks for mathematics, statistics and economics courses (PDF).
 
 ## Mathematics
 
@@ -155,6 +155,26 @@ Lecture notes, proof supplements, and problem banks for mathematics and statisti
 - [MeasureProbability_Ch04 Brownian Motion](<Mathematics/Measure-Theory-and-Probability/MeasureProbability_Ch04 Brownian Motion.pdf>)
 - [MeasureProbability_Ch05 The Strong Markov Property](<Mathematics/Measure-Theory-and-Probability/MeasureProbability_Ch05 The Strong Markov Property.pdf>)
 - [MeasureProbability_Combined](<Mathematics/Measure-Theory-and-Probability/MeasureProbability_Combined.pdf>)
+
+### Optimization
+
+- [Optimization_AppA Separation and Linear Programming Duality](<Mathematics/Optimization/Optimization_AppA Separation and Linear Programming Duality.pdf>)
+- [Optimization_Ch01 Convex Sets and Functions](<Mathematics/Optimization/Optimization_Ch01 Convex Sets and Functions.pdf>)
+- [Optimization_Ch02 Convex Problems and Linear Programming](<Mathematics/Optimization/Optimization_Ch02 Convex Problems and Linear Programming.pdf>)
+- [Optimization_Ch03 The Simplex Method](<Mathematics/Optimization/Optimization_Ch03 The Simplex Method.pdf>)
+- [Optimization_Ch04 Quadratic, Semidefinite and Conic Programming](<Mathematics/Optimization/Optimization_Ch04 Quadratic, Semidefinite and Conic Programming.pdf>)
+- [Optimization_Ch05 Optimality Conditions and Gradient Methods](<Mathematics/Optimization/Optimization_Ch05 Optimality Conditions and Gradient Methods.pdf>)
+- [Optimization_Ch06 Smooth and Strongly Convex Functions](<Mathematics/Optimization/Optimization_Ch06 Smooth and Strongly Convex Functions.pdf>)
+- [Optimization_Ch07 Lower Bounds, Acceleration, Frank-Wolfe](<Mathematics/Optimization/Optimization_Ch07 Lower Bounds, Acceleration, Frank-Wolfe.pdf>)
+- [Optimization_Ch08 Proximal Methods](<Mathematics/Optimization/Optimization_Ch08 Proximal Methods.pdf>)
+- [Optimization_Ch09 Fenchel Conjugates and Smoothing](<Mathematics/Optimization/Optimization_Ch09 Fenchel Conjugates and Smoothing.pdf>)
+- [Optimization_Ch10 Lagrangian Duality](<Mathematics/Optimization/Optimization_Ch10 Lagrangian Duality.pdf>)
+- [Optimization_Ch11 Dual Methods and Functional Constraints](<Mathematics/Optimization/Optimization_Ch11 Dual Methods and Functional Constraints.pdf>)
+- [Optimization_Ch12 Fixed-Point Iteration and Operator Splitting](<Mathematics/Optimization/Optimization_Ch12 Fixed-Point Iteration and Operator Splitting.pdf>)
+- [Optimization_Ch13 Newton and Quasi-Newton Methods](<Mathematics/Optimization/Optimization_Ch13 Newton and Quasi-Newton Methods.pdf>)
+- [Optimization_Ch14 Interior Point Methods](<Mathematics/Optimization/Optimization_Ch14 Interior Point Methods.pdf>)
+- [Optimization_Ch15 Integer Programming](<Mathematics/Optimization/Optimization_Ch15 Integer Programming.pdf>)
+- [Optimization_Combined](<Mathematics/Optimization/Optimization_Combined.pdf>)
 
 ### Real Analysis
 
@@ -479,3 +499,44 @@ Lecture notes, proof supplements, and problem banks for mathematics and statisti
 - [TimeSeries_Ch07 Multivariate Time Series](<Statistics/Time-Series-Analysis/TimeSeries_Ch07 Multivariate Time Series.pdf>)
 - [TimeSeries_Ch08 Integer-Valued Time Series Models](<Statistics/Time-Series-Analysis/TimeSeries_Ch08 Integer-Valued Time Series Models.pdf>)
 - [TimeSeries_Combined](<Statistics/Time-Series-Analysis/TimeSeries_Combined.pdf>)
+
+## Economics
+
+### Macroeconomics
+
+- [Macroeconomics_AppA Real Business Cycles and New Keynesian Models](<Economics/Macroeconomics/Macroeconomics_AppA Real Business Cycles and New Keynesian Models.pdf>)
+- [Macroeconomics_Ch01 The Science of Macroeconomics](<Economics/Macroeconomics/Macroeconomics_Ch01 The Science of Macroeconomics.pdf>)
+- [Macroeconomics_Ch02 The Data of Macroeconomics](<Economics/Macroeconomics/Macroeconomics_Ch02 The Data of Macroeconomics.pdf>)
+- [Macroeconomics_Ch03 National Income Where It Comes From and Where It Goes](<Economics/Macroeconomics/Macroeconomics_Ch03 National Income Where It Comes From and Where It Goes.pdf>)
+- [Macroeconomics_Ch04 The Monetary System What It Is and How It Works](<Economics/Macroeconomics/Macroeconomics_Ch04 The Monetary System What It Is and How It Works.pdf>)
+- [Macroeconomics_Ch05 Inflation Its Causes, Effects, and Social Costs](<Economics/Macroeconomics/Macroeconomics_Ch05 Inflation Its Causes, Effects, and Social Costs.pdf>)
+- [Macroeconomics_Ch06 The Open Economy](<Economics/Macroeconomics/Macroeconomics_Ch06 The Open Economy.pdf>)
+- [Macroeconomics_Ch07 Unemployment and the Labor Market](<Economics/Macroeconomics/Macroeconomics_Ch07 Unemployment and the Labor Market.pdf>)
+- [Macroeconomics_Ch08 Economic Growth I Capital Accumulation as a Source of Growth](<Economics/Macroeconomics/Macroeconomics_Ch08 Economic Growth I Capital Accumulation as a Source of Growth.pdf>)
+- [Macroeconomics_Ch09 Economic Growth II Population Growth and Technological Progress](<Economics/Macroeconomics/Macroeconomics_Ch09 Economic Growth II Population Growth and Technological Progress.pdf>)
+- [Macroeconomics_Ch10 Economic Growth III Growth Empirics and Policy](<Economics/Macroeconomics/Macroeconomics_Ch10 Economic Growth III Growth Empirics and Policy.pdf>)
+- [Macroeconomics_Ch11 Introduction to Economic Fluctuations](<Economics/Macroeconomics/Macroeconomics_Ch11 Introduction to Economic Fluctuations.pdf>)
+- [Macroeconomics_Ch12 Aggregate Demand I Building the IS-LM Model](<Economics/Macroeconomics/Macroeconomics_Ch12 Aggregate Demand I Building the IS-LM Model.pdf>)
+- [Macroeconomics_Ch13 Aggregate Demand II Applying the IS-LM Model](<Economics/Macroeconomics/Macroeconomics_Ch13 Aggregate Demand II Applying the IS-LM Model.pdf>)
+- [Macroeconomics_Ch14 The Open Economy Revisited The Mundell-Fleming Model and the Exchange-Rate Regime](<Economics/Macroeconomics/Macroeconomics_Ch14 The Open Economy Revisited The Mundell-Fleming Model and the Exchange-Rate Regime.pdf>)
+- [Macroeconomics_Ch15 Aggregate Supply and the Short-Run Tradeoff Between Inflation and Unemployment](<Economics/Macroeconomics/Macroeconomics_Ch15 Aggregate Supply and the Short-Run Tradeoff Between Inflation and Unemployment.pdf>)
+- [Macroeconomics_Ch16 A Dynamic Model of Economic Fluctuations](<Economics/Macroeconomics/Macroeconomics_Ch16 A Dynamic Model of Economic Fluctuations.pdf>)
+- [Macroeconomics_Ch17 Alternative Perspectives on Stabilization Policy](<Economics/Macroeconomics/Macroeconomics_Ch17 Alternative Perspectives on Stabilization Policy.pdf>)
+- [Macroeconomics_Ch18 Government Debt and Budget Deficits](<Economics/Macroeconomics/Macroeconomics_Ch18 Government Debt and Budget Deficits.pdf>)
+- [Macroeconomics_Ch19 The Financial System Opportunities and Dangers](<Economics/Macroeconomics/Macroeconomics_Ch19 The Financial System Opportunities and Dangers.pdf>)
+- [Macroeconomics_Ch20 The Microfoundations of Consumption and Investment](<Economics/Macroeconomics/Macroeconomics_Ch20 The Microfoundations of Consumption and Investment.pdf>)
+- [Macroeconomics_Combined](<Economics/Macroeconomics/Macroeconomics_Combined.pdf>)
+
+### Microeconomics
+
+- [Microeconomics_Ch01 Introduction Basic Mathematics, Demand and Supply](<Economics/Microeconomics/Microeconomics_Ch01 Introduction Basic Mathematics, Demand and Supply.pdf>)
+- [Microeconomics_Ch02 Consumer Preferences and Optimal Choice](<Economics/Microeconomics/Microeconomics_Ch02 Consumer Preferences and Optimal Choice.pdf>)
+- [Microeconomics_Ch03 Applications and Extensions of Consumer Theory](<Economics/Microeconomics/Microeconomics_Ch03 Applications and Extensions of Consumer Theory.pdf>)
+- [Microeconomics_Ch04 Production, Costs and Profit Maximization](<Economics/Microeconomics/Microeconomics_Ch04 Production, Costs and Profit Maximization.pdf>)
+- [Microeconomics_Ch05 Perfect Competition and Monopoly](<Economics/Microeconomics/Microeconomics_Ch05 Perfect Competition and Monopoly.pdf>)
+- [Microeconomics_Ch06 Game Theory and Oligopoly](<Economics/Microeconomics/Microeconomics_Ch06 Game Theory and Oligopoly.pdf>)
+- [Microeconomics_Ch07 Factor Markets and Income Distribution](<Economics/Microeconomics/Microeconomics_Ch07 Factor Markets and Income Distribution.pdf>)
+- [Microeconomics_Ch08 General Equilibrium and Welfare Economics](<Economics/Microeconomics/Microeconomics_Ch08 General Equilibrium and Welfare Economics.pdf>)
+- [Microeconomics_Ch09 Market Failure Externalities and Public Goods](<Economics/Microeconomics/Microeconomics_Ch09 Market Failure Externalities and Public Goods.pdf>)
+- [Microeconomics_Ch10 Economics of Information](<Economics/Microeconomics/Microeconomics_Ch10 Economics of Information.pdf>)
+- [Microeconomics_Combined](<Economics/Microeconomics/Microeconomics_Combined.pdf>)
