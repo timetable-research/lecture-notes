@@ -502,6 +502,22 @@ Lecture notes, proof supplements, and problem banks for mathematics, statistics 
 
 ## Economics
 
+### Econometrics
+
+- [Econometrics_Ch01 Correlation and Simple Regression](<Economics/Econometrics/Econometrics_Ch01 Correlation and Simple Regression.pdf>)
+- [Econometrics_Ch02 Multiple Regression and Goodness of Fit](<Economics/Econometrics/Econometrics_Ch02 Multiple Regression and Goodness of Fit.pdf>)
+- [Econometrics_Ch03 Projection and the Gauss-Markov Theorem](<Economics/Econometrics/Econometrics_Ch03 Projection and the Gauss-Markov Theorem.pdf>)
+- [Econometrics_Ch04 Hypothesis Testing](<Economics/Econometrics/Econometrics_Ch04 Hypothesis Testing.pdf>)
+- [Econometrics_Ch05 Model Misspecification and Multicollinearity](<Economics/Econometrics/Econometrics_Ch05 Model Misspecification and Multicollinearity.pdf>)
+- [Econometrics_Ch06 Restricted Least Squares, the F Test and the Chow Test](<Economics/Econometrics/Econometrics_Ch06 Restricted Least Squares, the F Test and the Chow Test.pdf>)
+- [Econometrics_Ch07 Conditional Expectation and Modes of Convergence](<Economics/Econometrics/Econometrics_Ch07 Conditional Expectation and Modes of Convergence.pdf>)
+- [Econometrics_Ch08 Large-Sample Theory of Least Squares](<Economics/Econometrics/Econometrics_Ch08 Large-Sample Theory of Least Squares.pdf>)
+- [Econometrics_Ch09 Endogeneity and Instrumental Variables](<Economics/Econometrics/Econometrics_Ch09 Endogeneity and Instrumental Variables.pdf>)
+- [Econometrics_Ch10 Heteroskedasticity](<Economics/Econometrics/Econometrics_Ch10 Heteroskedasticity.pdf>)
+- [Econometrics_Ch11 Time Series and Serial Correlation](<Economics/Econometrics/Econometrics_Ch11 Time Series and Serial Correlation.pdf>)
+- [Econometrics_Ch12 Generalized Least Squares](<Economics/Econometrics/Econometrics_Ch12 Generalized Least Squares.pdf>)
+- [Econometrics_Combined](<Economics/Econometrics/Econometrics_Combined.pdf>)
+
 ### Macroeconomics
 
 - [Macroeconomics_AppA Real Business Cycles and New Keynesian Models](<Economics/Macroeconomics/Macroeconomics_AppA Real Business Cycles and New Keynesian Models.pdf>)
