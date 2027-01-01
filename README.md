@@ -474,11 +474,12 @@ Lecture notes, proof supplements, and problem banks for mathematics, statistics 
 - [StochasticProcesses_Ch02 Markov Chains](<Statistics/Stochastic-Processes/StochasticProcesses_Ch02 Markov Chains.pdf>)
 - [StochasticProcesses_Ch03 Classification of States](<Statistics/Stochastic-Processes/StochasticProcesses_Ch03 Classification of States.pdf>)
 - [StochasticProcesses_Ch04 Stationary Distributions and Limits](<Statistics/Stochastic-Processes/StochasticProcesses_Ch04 Stationary Distributions and Limits.pdf>)
-- [StochasticProcesses_Ch05 Absorption, Gambler's Ruin and Branching](<Statistics/Stochastic-Processes/StochasticProcesses_Ch05 Absorption, Gambler's Ruin and Branching.pdf>)
+- [StochasticProcesses_Ch05 Absorption, Recurrence and Branching](<Statistics/Stochastic-Processes/StochasticProcesses_Ch05 Absorption, Recurrence and Branching.pdf>)
 - [StochasticProcesses_Ch06 Reversibility and MCMC](<Statistics/Stochastic-Processes/StochasticProcesses_Ch06 Reversibility and MCMC.pdf>)
 - [StochasticProcesses_Ch07 The Poisson Process](<Statistics/Stochastic-Processes/StochasticProcesses_Ch07 The Poisson Process.pdf>)
 - [StochasticProcesses_Ch08 Continuous-Time Markov Chains](<Statistics/Stochastic-Processes/StochasticProcesses_Ch08 Continuous-Time Markov Chains.pdf>)
 - [StochasticProcesses_Ch09 Renewal Processes](<Statistics/Stochastic-Processes/StochasticProcesses_Ch09 Renewal Processes.pdf>)
+- [StochasticProcesses_Ch10 Brownian Motion](<Statistics/Stochastic-Processes/StochasticProcesses_Ch10 Brownian Motion.pdf>)
 - [StochasticProcesses_Combined](<Statistics/Stochastic-Processes/StochasticProcesses_Combined.pdf>)
 
 ### Survival Analysis
